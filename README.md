@@ -24,6 +24,10 @@ RECOMMENDATIONS: refresh creative / review frequency; consider phasing back the 
 LIMITATIONS: last-click attribution (correlation, not incrementality); 1 campaign-day with NULL clicks; ...
 grounding=100%  evidence items=3  (429 ms)
 ```
+<br>
+<p align="center">
+<img src="docs/mai_image.png" title="Frontend UI">
+ </p>
 
 ```text
 $ python -m mpia.agent.cli ask 'How should I allocate a $50,000 marketing budget?'   # proposes, never executes
